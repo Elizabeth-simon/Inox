@@ -1,0 +1,266 @@
+"INOX APPLICATION
+A PVR INOX EXPERIENCE",,,,,,
+Version No: 21.16,,,,Verified By: Rugma raghav,,
+Tested By: Elizabeth Simon,,,,Date: 16-09-2025,,
+"Enviromental Details: Android , chrome",,,,Module Name: More,,
+Test Id,Test Description,Test Procedure,Test Data,Expected Result,Actual Result,Status
+IX_M_001,"check whether all other optins in the ""More"" works properly","1. Open INOX app
+2. Navigate ""More""
+3. click on the options that's in there",,"should be able to get other informations from the ""More"" option","Can be able to see the other options in the ""More"" field and also is working properly",Pass
+IX_M_002,verify whether the ODR portal option works properly and also see whether the page loads within 2-3 seconds,"1. Open INOX app
+2. Navigate ""More""
+3. Click on the ""ODR portal""",,should be able to check and see whether the drop down works for ODR and also the page should work within 2-3 seconds in good internet connection.,Can be able to see the page being fully loaded within 2-3 seconds after clicking the option,Pass
+IX_M_003,Ensure the page contains the information for the user to know what to do to login or register for becoming the ODR investor,"1. Open INOX app
+2. Navigate ""More""
+3. Click on the ""ODR Portal""
+4. Check for the instructions",,"should be able to see the instructions for the users how to login or register in ODR portal
+(ODR portal: An online platform by the Government of India to quickly resolve consumer disputes digitally and easily without going to court.)",can be able to see the instructions clear in that page,Pass
+IX_M_004,"Check whether the Email field, Password fields and the Login button works properly","1. Open INOX app
+2. Navigate ""More""
+3. Click on the ""ODR Portal""
+4. navigate the fileds and buttons",,should be able to type/ input the email and password on the fields and also the login button should work properly ,can be able to type down the email and password and also the login button works properly,Pass
+IX_M_005,ensure whether the field shows error if the email or the password is invalid or incorrect,"1. Open INOX app
+2. Navigate ""More""
+3. Click on the ""ODR Portal""
+4. navigate the fileds and buttons
+5. Type down","email:""jjgigfih"" and ""jgjdgjbjs@gmail.com""
+password: randome numbers",should be able to see the error message when the we input the invalid email or password ,can be able to see the error when we type in the invalid password,Pass
+IX_M_006,"Check whether the ""Keep me login"" check button works","1. Open INOX app
+2. Navigate ""More""
+3. Click on the ""ODR Portal""
+4. navigate the fileds and buttons
+5. Type down
+6. Click on the ""keep me login"" check box",,should be automaticaly loggin after clicking that button,the page automatically logs for the user,Pass
+IX_M_007,"Check whether the ""Bulk Gift card"" in more option's page loads within 2-3 seconds","1. Open INOX app
+2. Navigate ""More"" from the Ribbon
+3. Click on the ""Bulk Gift card""",,should be able to see the page being loaded in 2-3 seconds,the page and also the options works,Pass
+IX_M_008,Verify all the fields works properly,"1. Open INOX app
+2. Navigate ""More""
+3. Click on the ""Bulk gift card"" option
+4. Click on any the field.","Name: Ehdjnmxn
+",should be able to work properly and also can input anything,can input in all the fields,Pass
+IX_M_009,Check whether there is only 2 or more spaces can input in name field,"1. Open INOX app
+2. Navigate ""More"" 
+3. Click on ""Bulk gift cards""
+4. Click on the Name field
+4. Type the name along with Spaces in between the first, secon and Third name or more than 3 spaces",Name: adjfjasg akgfkag DGkG,Should be able to input more than 2 spaces in the name field,Can input spaces more than 2,Pass
+IX_M_010,Verify whether it shows Error message if the email address is typed wrong,"1. Open INOX app
+2. Navigate ""More""
+3. Click on ""Bulk Gift cards"" from the options
+4. Click on the Email field
+5. Type either the correct email or just the email without @",Email: eliza1324,should show the Error message when the email is Invalid,it shows the error message when the email is not fully written according to the criteria,Pass
+IX_M_011,Ensure whether the phone number field only accepts numbers,"1. Open INOX app
+2. Navigate ""More""
+3. Click on ""Bulk Gift Card"" from the options
+4. Click on the Number field
+5. Type in letters first in the field and the the Numbers
+","first typed: phone
+secon type : 39279427497",should be only show number in the field when typing and also should not see letters when inputing letters in the phone number fields ,only the number can be visible in the field and cannot enter letters,Pass
+IX_M_012,Can be able to enter Location in the location field,"1. Open INOX app
+2. Navigate ""More""
+3. Click on ""Bulk Gift card"" from the options
+4. Click on the Number fields
+5. Type in the location",Kochi,should be able to type in the location in the field,can be able to type in the locations,Pass
+IX_M_013,can be able to type in the Company name in the company name field,"1. Open INOX app
+2. Navigate ""More""
+3. Click on ""Bulk Gift card"" from the options
+4. Click on the Company field
+5. Type in the comapny name",Infosys,should be able to input the company name to the field,can be able to input in that field,Pass
+IX_M_014,ensure whether it shows suggestions or other company names when typing in the first letters of the company for easy input,"1. Open INOX app
+2. Navigate ""More""
+3. Click on ""Bulk Gift card"" from the options
+4. Click on the phone number field
+5. Type any few letters of the company","""Inf""",should be able to show the sugggestion letters,there is no suggestions showing when typing in the company name,Fail
+IX_M_015,"Verify whether can be input any messages without limits in the ""Your Message"" fields","1. Open INOX app
+2. Navigate ""More""
+3. Click on ""Bulk Gift card"" from the options
+4.Click on the ""Your message"" field
+5. type the message",,should be able to input anything in that field without any limits,can be able to input without any limits,Pass
+IX_M_016,"Check whether the ""Copy to self"" check box works when it being clicked","1. Open INOX app
+2. Navigate ""More""
+3. Click on ""Bulk Gift card"" from the options
+4. click on the ""copy to self"" check box",,should be able click on the check box and it should be seen as checked,can be able to click on the check box and also the check box shows being checked when it is clicked,Pass
+IX_M_017,"Check whether the ""Get OTP"" button works","1. Open INOX app
+2. Navigate ""More""
+3. Click on ""Bulk Gift card"" from the options
+4. Click on the ""Get OTP"" Button",,should be able to work the button,can be able to click the Get OTP button,Pass
+IX_M_018,ensure whether the OTP is sented to the number which is given,"1. Open INOX app
+2. Navigate ""More""
+3. Click on ""Bulk Gift card"" from the options
+4. Click on the ""get OTP"" button",6789,should be able to get the OTP to the number or to the Email that is entered in the fields,The OTP is sented to the registered number and to the emial that is ityped in the field,Pass
+IX_M_019,Ensure whether the social media icons in the page redirects the user to the apps social medias,"1. Open INOX app
+2. Navigate ""More""
+3. Click on ""Bulk Gift card"" from the options
+4. Click on any social media icons in the page",clicked on instagram icon,should redirect the page to the selected social media of INOX,can be able to see Instagram when clicked on the Icon and also the page is autoatically redirected to instagram,Pass
+IX_M_020,"Ensure one of the options in ""More"" called"" Screen it"" works when being clicked","1. Open INOX app
+2. Navigate ""More""
+3. Click on ""Screen it""",,The page should load to the option that is being selected,can be able to see the page being loaded and also on display,Pass
+IX_M_021,"Verify whether the ""+let's start!"" button works and also show the loaded page","1. Open INOX app
+2. Navigate ""More""
+3. Click on ""Screen it""
+4. click on the ""+let's start"" button",,should be able to click the button and the page should be visible after clicking it,can be able to see the page after clicking on the button,Pass
+IX_M_022,Check whether the profile icon in the Screen it works,"1. Open INOX app
+2. Navigate ""More""
+3. Click on ""Screen it""
+4. Navigate the Profile Icon",,should be able to see the profile page loaded to the screen and display it within 2-3 sec,Can see the page being loaded and also being displayed with all the fields,Pass
+IX_M_023,"check whether the ""+Create profile"" button is clickable and directed to the page with field page","1. Open INOX app
+2. Navigate ""More""
+3. Click on ""Screen it""
+4. click on the ""+Create profile"" button of the profile ",,should be able to see the profile page loaded to the screen and display it within 2-3 sec,Can see the page being loaded and also being displayed with all the fields,Pass
+IX_M_024,"Check whether it shows ""Error message when skipped to next field without typing the first field","1. Open INOX app
+2. Navigate ""More""
+3. Click on ""Screen it""
+4. click on each fields when the page is loaded and skip the name field and then continue typing from the second field","Name:   eliz
+Stage name:  ",should be able to see Error message after skipping a field withouut clicking on the save button,cannot see the error message after skipping the first (or any) field and only shows error after clicking the save button,Fail
+IX_M_025,Verify whether each fields shows what to type in in each fields,"1. Open INOX app
+2. Navigate ""More""
+3. Click on ""Screen it""
+4. the profile page fields",,should show what to type in each fields,can see it in each fields,Pass
+IX_M_026,"check whether the facebook link, Instagram link and X link fields is editable","1. Open INOX app
+2. Navigate ""More""
+3. Click on ""Screen it"" thnen to the profile
+4. Navigate the ""Facebook Link"", ""Instagram"" and ""X (Twitter)",https://www.instagram.com/@wert,should be able to edit the already given demo link and retype the link that is correct/ users link,can be able to edit the demo link and also retype it,Pass
+IX_M_027,Check whether the we can copy paste the links to each fields,"1. Open INOX app
+2. Navigate ""More""
+3. Click on ""Screen it"" then to the profile
+4. Go to each social medias and copy the account URL
+5. go back to Inox app, Screenit profile and paste each URL to the URL fields ",,should be able to copy and paste each url of the profiles of social medias,can be able to copy and paste to the respective fields,Pass
+IX_M_028,verify whether all those fields are correctly directed to the correct social media pages,"1. Open INOX app
+2. Navigate ""More""
+3. Click on ""Screen it"" then to the profile page
+4. Click on the hyper link in those fields where the link is pasted",www.facebook.com,should be able to direct the page to the socia medias when clicking on the link or cpy and pasting the link to the search engine,page is loaded and shows the social media account when the link is being clicked or copy and pasted to the search engine,Pass
+IX_M_029,"Check whether the drop down list of the field ""Preferred Genres""  works properly and shows all kind of genres","1. Open INOX app
+2. Navigate ""More""
+3. Click on ""Screen it"" then to the profile page
+4. navigate the ""Preferred Genres""
+5. Click on it (drop down list)",,should see the genres while clicking on the drop down list,can see the genres after clicking the dropdown list,Pass
+IX_M_030,Check whether the Genre list has all the Genres in it,"1. Open INOX app
+2. Navigate ""More""
+3. Click on ""Screen it"" then to the profile page
+4. navigate the ""Preferred Genres""
+5. Click on it (drop down list)
+6. Slowly scroll down",,should see all kind of genres in the history of movies,"Not all Genres are there but it only contains common genres.
+It misses ""Western, Noir, Cyberpunk, political, Action Thriller. Spy/Espionage, Experimental/Art filim, Fantasy Romance,Paranormal"" and many more",Fail
+IX_M_031,"Ensure by clicking the ""Discard button"" and then reopening the profile page, it removes all the informations that is typed in each fields","1. Open INOX app
+2. Navigate ""More""
+3. Click on ""Screen it"" then to the profile page
+4. navigate the ""Discard"" button
+5. Click on it ",,should be cleared all kind of informations that is already inputted in the fields,it does clear all the informations in all the fields that is typed after clicking the discard button and then going back to the ScreenIt profile except the name that is already registered in defult account,Pass
+IX_M_032,"Ensure by clicking the Save button, it saves all the informations and then make a profile and also can be editable if wanted to add more or new details","1. Open INOX app
+2. Navigate ""More""
+3. Click on ""Screen it"" then to the profile page
+4. navigate the ""Save"" button
+5. Click on it",,should be able to see the account informations in each fields that is saved even after the page is cleared and also can retype new informations or message in the Bio after clicking on the profile icon,can be able to save every informations in the field and also is editable after clicking the profile icon,Pass
+IX_M_033,Verify whether the search bar for the live movie shows that was watched from other creators and creator works properly ,"1. Open INOX app
+2. Navigate ""More""
+3. Click on ""screen it""
+4. Navigate the ""Top creators"" button and click on it
+5. Click on the search bar on the top",,should show all the creators and movie shows after clicking on the search bar,can be able to see the top creators and also the live theater movies when clicking on the search icon,Pass
+IX_M_034,"Ensure it shows the Scree It page after clicking the back option of the ""Top Creators""","1. Open INOX app
+2. Navigate ""More""
+3. Click on ""screen it""
+4. Navigate the ""Top creators"" button and click on it
+5. Go on the ""Back"" option",,"should be able to see the current page after clicking ""back"" hyperlink for checking the creators and movies",it shows the starting page instead of the current page ,Fail
+IX_M_035,check whether the search bar shows all the shows that is being screened,"1. Open INOX app
+2. Navigate ""More""
+3. Click on ""screen it""
+4. Navigate the ""Top creators"" button and click on it
+5. Click on the search bar on the top","searched: ""Jab tak hai jaan""",should show the screened movies when clicking on the search bar and also should see the movies that was being searched,it does shows the screened movies when clicking on the search bar and also shows the movies that's being searched that was screened.,Pass
+IX_M_036,ensure it shows an error message after clicking on the show without creating an account,"1. Open INOX app
+2. Navigate ""More""
+3. Click on ""screen it""
+4. Navigate the ""Top creators"" button and click on it
+5. Click on the search bar on the top
+6. Click any movies which is Currently Live on show
+7. check for the Error message","searched: ""Jab tak hai jaan""",should show an error message if the profile was not created when clicking on the show to book,can see the error message being displayed and also explains the reason in short way.,Pass
+IX_M_037,"verify whether the error pop up directs to the profile page after clicking ""ok"" button in that message","1. Open INOX app
+2. Navigate ""More""
+3. Click on ""screen it""
+4. Navigate the ""Top creators"" button and click on it
+5. Click on the search bar on the top
+6. Click any movies which is Currently Live on show
+7. check for the Error message
+8. click on the ""ok"" button""
+9/ click on the ""+Create Profile""",,"should be able to see the erroro pop up and also direct to the propfile page after clicking the ""+Create propfile"" button",the page is directed to the profile page after clicking on the button,Pass
+IX_M_038,"Ensure whether the ""how screen IT works"" button is clickable","1. Open INOX app
+2. Click on ""More""
+3. Navigate ""Screen It""
+""Click on ""How Screen IT works"" button",,should be able to see the page being loaded after clicking the button,can see the page after clicking on the button,Pass
+IX_M_039,ensure the page automaticaly loaded to the guide page,"1. Open INOX app
+2. Click on ""More""
+3. Navigate ""Screen It""
+""Click on ""How Screen IT works"" button",,should be able to see the page being loaded and also shows the instructions clearly for how screen IT works,the page shows the guide page after being loaded,Pass
+IX_M_040,verify whether it shows the detailed step by step guide/instruction of how to book a screen it show after clicking the button,"1. Open INOX app
+2. Click on ""More""
+3. Navigate ""Screen It""
+""Click on ""How Screen IT works"" button",,"should be able to show the detailed steps for each buttons in that page ""Screen IT""",can see the instruction to how the screen IT works and how each buttons works and for what those buttons are worked,Pass
+IX_M_041,"check whether the ""creater your screening""  button is clickable in the ""how Screen IT works"" page","1. Open INOX app
+2. Click on ""More""
+3. Navigate ""Screen It""
+""Click on ""How Screen IT works"" button
+4. Navigate the ""Create your Screening"" button and click on it",,button should be clickable ,can click on the button and shows the page,Pass
+IX_M_042,"check whether the ""upcoming shows"" button works and the page is loaded","1. Open INOX app
+2. Navigate ""More""
+3. Click on ""screen it""
+4. Navigate ""Upcoming shows"" and click on it
+",,should show the page and it's condent after clicking the page,"the page is loaded after clicking on the button and also shows what's in that page after clicking the ""Upcoming shows"" button",Pass
+IX_M_043,"verify it shows all type of shows that is currently showing in ""screen it"" and if there's nothing the message should show ""no shows!""  in the page","1. Open INOX app
+2. Navigate ""More""
+3. Click on ""screen it""
+4. Navigate ""Upcoming shows"" and click on it
+",,should show a message that says wheather there's a show which is currently running ir not,it shows the message when there is no shows,Pass
+IX_M_044,"Verify whether it shows ""Error"" message if we click on the ""+Create your Screening!"" if the profile is not created","1. Open INOX app
+2. Navigate ""More""
+3. Click on ""screen it""
+4. Navigate ""Upcoming shows"" and click on it
+5. Click on the ""+Create your Screening!"" button and check for the error pop up",,should show the error message and also the button that could lead to the profile page,"the message came with the ""+create your screening"" button and when being clicked on the button, it directs to the profile page",Pass
+IX_M_045,"Check whether thee ""Curated shows"" in ""More"" option works","1. Open INOX app
+2. Navigate ""More""
+3. Click on ""Curated shows"" button",,should be able to load the page and the content in that page,"the ""curated shows"" button works after clicking on the button and also shows the page in the screen",Pass
+IX_M_046,check whether it shows all kind of handpicked movies which was by the app and also the re-released movies in the given location,"1. Open INOX app
+2. Naviggate ""More""
+3. Click on the ""Curated shows"" button
+4. Check for the re-release shows in the page",Ravanaprabhu,should show all the re-released movies that is released in the given location theater in that page,can see the handpicked shows which is also re-released movies that was runned on the theater on that day and also in that month,Pass
+IX_M_047,verify it shows a message if there is no re-releasing movie,"1. Open INOX app
+2. Navigate ""More""
+3. Click on the ""Curated shows"" button
+4. Check for the re-release shows in the page",,should show a message that says wheather re-released movies are currently on theater or not,"it does shows the message which says ""there is no currated content currently listed in your city"" when there's no movies",Pass
+IX_M_048,"ensure that the ""go home"" button works and direct to the home page","1. Open INOX app
+2. Navigate ""More""
+3. Click on the ""Curated shows"" button
+4. click on the ""go home"" button",,should work the button and direct to the home page,"it does directed to the home page after being clicked on the ""Go home"" button",Pass
+IX_M_049,"check whether the ""Experiences"" in ""More"" option works and shows the page","1. Open INOX app
+2. Navigate ""More""
+3. Click on the ""Experience"" button
+4. Check for the theaters in the page",,should be able to show all the content of that page after being loaded,it does shows the content of that page after being clicked on that button,Pass
+IX_M_050,check whether all the luxury theater which is for personal use (for the user and friends and family) in the given location is in the page,"1. Open INOX app
+2. Navigate ""More""
+3. Click on the ""Experience"" button
+4. Check for the theaters in the page",,should show all kind of luxurious PVR theaters when clicked on that option,can be able to see all the PVR theaters whic is in the given location,Pass
+IX_M_051,"verify whether the ""book now"" button works for the selected theater and shows the realsed movies","1. Open INOX app
+2. Navigate ""More""
+3. Click on the ""Experience"" button
+4. Check for the theaters in the page
+5. click on one of the theaters and click on ""book now"" button","selected ""kotak LUXE""",should work the button to book shows on the specific theater,"the ""Book now"" button works after being clicked on the selected theater",Pass
+IX_M_052,"check whether the ""book"" button works for the selected movies","1. Open INOX app
+2. Navigate ""More""
+3. Click on the ""Experience"" button
+4. Check for the theaters in the page
+5. click on one of the movies in that list",,"should be able to book movies/shows in the selected theater after clicking the ""book"" button","can book movies in the selected theater after clicking the button ""Book"" under the movies which was currently running in that theater",Pass
+IX_M_053,verify whether the time slot and seats selection page and the selection seat works  ,"1. Open INOX app
+2. Navigate ""More""
+3. Click on the ""Experience"" button
+4. Check for the theaters in the page
+5. click on one of the movies in that list
+6. click on ""book"" button
+7. click on the time slots and seats selection works","Selected movie: ""KANTARA A LEGEND CHAPTER 1"" ",should be able to book the time slot for the movie and also choose the seats,can select the time for the movie from the given time options and also can choose which seats are needed,Pass
+IX_M_054,check whether the payment page works,"1. Open INOX app
+2. Navigate ""More""
+3. Click on the ""Experience"" button
+4. Check for the theaters in the page
+5. after clicking on the selected movie, click on the payment settlement",via.google pay,"should show the payment page and also the instructions to pay for the movie and seats after clicking on the ""book now"" button","it shows the payment page after clicking the ""Pay ₹xxx"" button after selecting the movie and the seats and also can safely pay  for the seats via choosen payment methods",Pass
+IX_M_055,verify whether the video that shows how the theater looks works when clicking on the video play icon on each theaters,"1. Open INOX app
+2. Navigate ""More""
+3. Click on the ""Experience"" button
+4. Check for the theaters in the page
+5.click on the ""video icon"" of one of the theaters",,should show the video of how the theater interior looks like when clicking on the video play icon near the theaters photo,"cannot see any type of videos. sometimes the video play button doesn't work and sometimes it says ""video is unavailable""",Fail
